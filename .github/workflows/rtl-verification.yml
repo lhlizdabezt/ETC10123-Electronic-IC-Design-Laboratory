@@ -1,0 +1,37 @@
+name: RTL verification
+
+on:
+  push:
+    paths:
+      - "projects/spi-master-asic/RTL/**"
+      - "projects/spi-master-asic/Sim/RTL/**"
+      - ".github/workflows/rtl-verification.yml"
+  pull_request:
+    paths:
+      - "projects/spi-master-asic/RTL/**"
+      - "projects/spi-master-asic/Sim/RTL/**"
+      - ".github/workflows/rtl-verification.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/spi-master-asic
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install --yes iverilog
+      - name: Compile and run the self-checking testbench
+        run: |
+          mkdir -p build
+          iverilog -g2012 -Wall -o build/spi_master_tb \
+            RTL/spi_master.v Sim/RTL/spi_master_tb.v
+          vvp build/spi_master_tb | tee build/rtl.log
+          grep -F "Passed transactions : 8" build/rtl.log
+          grep -F "Failed checks       : 0" build/rtl.log
+          grep -F "TEST PASSED" build/rtl.log

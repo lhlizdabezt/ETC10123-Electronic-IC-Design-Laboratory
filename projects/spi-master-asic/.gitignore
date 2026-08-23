@@ -1,0 +1,52 @@
+# Synopsys/VCS generated data
+csrc/
+simv*
+simv.daidir/
+*.vpd
+*.vcd
+*.key
+ucli.key
+DVEfiles/
+verdiLog/
+*.log
+*.svf
+*.sdf.X
+alib-*/
+WORK/
+work/
+*.pvl
+*.mr
+*.syn
+*.dlib/
+*.ndm/
+z_icvDRC_run/
+
+# Generated design artifacts
+syn/output/*
+syn/reports/*
+syn/work/*
+PnR/output/*
+PnR/reports/*
+PnR/work/*
+Formal/Post_syn/reports/*
+Formal/Post_PnR/reports/*
+Sim/Post_Syn/build/*
+Sim/Post_PnR/build/*
+
+# Preserve directory placeholders
+!**/.gitkeep
+
+# Proprietary libraries
+Lib/db/*
+Lib/ndm/*
+Lib/gds/*
+Lib/verilog/*
+Lib/tech/milkyway/*
+Lib/tech/star_rcxt/*
+Lib/tech/icv_drc/*
+!Lib/**/.gitkeep
+!Lib/README.md
+!Lib/setup_campus_libraries.sh
+
+# Local archives
+*.zip
