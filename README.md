@@ -14,13 +14,13 @@
 
 # ETC10123 — Electronic Integrated Circuit Design Laboratory
 
-An auditable laboratory portfolio covering Linux and schematic preparation,
-RTL design, simulation, synthesis, formal equivalence, physical implementation,
-and the final SPI Master ASIC project defense.
+Six course laboratories and a final 8-bit SPI master project covering schematic
+preparation, Verilog RTL, simulation, synthesis, formal equivalence, and physical
+implementation.
 
-**Student:** Lương Hải Long — 22207056
-**Project collaborator:** Trần Minh Thiên — 23207020
-**Institution:** University of Science, Vietnam National University Ho Chi Minh City
+- **Student:** Lương Hải Long
+- **Project collaborator:** Trần Minh Thiên
+- **Institution:** University of Science, Vietnam National University Ho Chi Minh City
 
 ## Engineering focus
 
@@ -108,7 +108,7 @@ Download the assessed reports and presentation from the [coursework release](htt
 
 Academic citation metadata is available in [`CITATION.cff`](CITATION.cff).
 Project questions may be sent to
-[22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn) or
+[luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) or
 [Luong Hai Long on LinkedIn](https://www.linkedin.com/in/lhlizdabezt).
 
 ## License
