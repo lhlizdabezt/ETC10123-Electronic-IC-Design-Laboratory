@@ -24,7 +24,7 @@ and the final SPI Master ASIC project defense.
 
 ## Engineering focus
 
-The capstone implements an 8-bit SPI Master with full-duplex Mode 0 transfers,
+The final course project implements an 8-bit SPI Master with full-duplex Mode 0 transfers,
 MSB-first ordering, active-low chip select, a 100 MHz system clock, and a
 12.5 MHz default serial clock. The repository preserves the reusable RTL,
 self-checking testbench, constraints, and front-end/back-end flow scripts while
@@ -33,6 +33,21 @@ keeping licensed campus technology data out of version control.
 <div align="center">
   <img src="assets/course-motion.svg" alt="SPI Master ASIC evidence sequence" width="100%">
 </div>
+
+## Run the public RTL check
+
+Install Icarus Verilog and run these commands from the repository root.
+
+```bash
+cd projects/spi-master-asic
+mkdir -p build
+iverilog -g2012 -Wall -o build/spi_master_tb RTL/spi_master.v Sim/RTL/spi_master_tb.v
+vvp build/spi_master_tb
+```
+
+The testbench should report eight passed transactions, zero failed checks, and
+`TEST PASSED`. The [campus flow guide](docs/REPRODUCIBILITY.md) covers synthesis,
+formal equivalence, physical implementation, and post-route simulation.
 
 ## Verified evidence
 
@@ -87,7 +102,7 @@ Versioned releases contain:
 - a clean source snapshot for campus execution;
 - permitted report source and visual evidence.
 
-Start with the [latest release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/latest).
+Download the assessed reports and presentation from the [coursework release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/tag/v1.0.0). The [latest release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/latest) provides the current source snapshot.
 
 ## Citation and contact
 
