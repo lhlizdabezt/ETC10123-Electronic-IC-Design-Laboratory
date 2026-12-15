@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If this laboratory repository supports your study, cite the repository and its contributors."
 title: "ETC10123 Electronic Integrated Circuit Design Laboratory"
 type: software
-version: 1.0.0
-date-released: 2026-08-24
+version: "1.0.3"
+date-released: "2026-12-15"
 authors:
   - family-names: "Lương"
     given-names: "Hải Long"
@@ -11,5 +11,5 @@ authors:
   - family-names: "Trần"
     given-names: "Minh Thiên"
 repository-code: "https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory"
-url: "https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory"
+url: "https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/tag/v1.0.3"
 license: MIT

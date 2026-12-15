@@ -3,6 +3,7 @@ Makefile
 CHANGELOG.md
 RTL/spi_master.v
 Sim/RTL/spi_master_tb.v
+Sim/RTL/spi_byte_sweep.sv
 Sim/RTL/run_rtl.sh
 Sim/Post_Syn/run_post_syn.sh
 Sim/Post_Syn/run_post_syn_sdf.sh

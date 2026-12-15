@@ -7,6 +7,10 @@ Begin with
 and the project README. Keep the RTL, testbench, constraints, report, and slides
 aligned to the same Mode 0, eight-bit contract.
 
+### Supplemental simulation
+
+The [additional RTL check](../README.md#supplemental-rtl-simulation) runs in Icarus Verilog and in GitHub Actions. It was added after the course assessment. Keep its results separate from the original directed simulations and the campus timing reports.
+
 ## 2. Configure licensed dependencies locally
 
 Run the library-discovery script only on an authorized campus machine. Keep all

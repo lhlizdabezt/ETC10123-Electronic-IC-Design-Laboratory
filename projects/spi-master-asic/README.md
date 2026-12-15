@@ -67,3 +67,8 @@ The recorded flow demonstrates RTL verification, synthesis, logical
 equivalence, physical implementation, and scoped post-route checks. It does not
 establish foundry-qualified DRC, extracted LVS, IR-drop/EM, DFT, coverage, or
 multi-corner signoff. Do not describe the design as tapeout-ready.
+
+
+## Supplemental simulation
+
+The [byte-pair test](Sim/RTL/spi_byte_sweep.sv) exercises full-duplex RTL transfers at three clock dividers. The [run instructions](../../README.md#supplemental-rtl-simulation) describe the coverage separately from the original course work.

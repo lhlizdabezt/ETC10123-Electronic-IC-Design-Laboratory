@@ -35,3 +35,7 @@ jobs:
           grep -F "Passed transactions : 8" build/rtl.log
           grep -F "Failed checks       : 0" build/rtl.log
           grep -F "TEST PASSED" build/rtl.log
+      - name: Run the supplemental RTL sweep
+        run: |
+          iverilog -g2012 -Wall -s spi_byte_sweep -o build/spi_byte_sweep RTL/spi_master.v Sim/RTL/spi_byte_sweep.sv
+          vvp build/spi_byte_sweep
