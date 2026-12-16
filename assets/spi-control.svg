@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="622" viewBox="0 0 1200 622" role="img" aria-labelledby="title desc">
+<title id="title">An SPI Mode 0 transfer with two start requests</title>
+<desc id="desc">The request at cycle 0 sends A5. The request at cycle 28 is ignored. Eight rising clock edges sample 3C, and done pulses at cycle 64. These are RTL samples at a divider of four.</desc>
+<rect width="1200" height="622" rx="14" fill="#111d2d"/>
+<g font-family="Arial, sans-serif" fill="#f6f3e9">
+<text x="36" y="48" font-size="32" fill="#f6f3e9" text-anchor="start" font-weight="700">A second start request during an SPI transfer</text>
+<text x="1164" y="46" font-size="21" fill="#ffc069" text-anchor="end" font-weight="700">MODE 0   /   RTL</text>
+<text x="36" y="84" font-size="23" fill="#c1d2e5" text-anchor="start" font-weight="400">One sample per 100 MHz system clock cycle. The serial clock runs at 12.5 MHz.</text>
+<text x="36" y="140" font-size="21" fill="#c1d2e5" text-anchor="start" font-weight="400">Cycle</text>
+<text x="178" y="140" font-size="22" fill="#ffc069" text-anchor="middle" font-weight="700">0</text>
+<path d="M178 153V513" stroke="#ffc069" stroke-opacity=".22" stroke-width="2"/>
+<text x="234" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">4</text>
+<path d="M234 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="346" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">12</text>
+<path d="M346 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="458" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">20</text>
+<path d="M458 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="570" y="140" font-size="22" fill="#ffc069" text-anchor="middle" font-weight="700">28</text>
+<path d="M570 153V513" stroke="#ffc069" stroke-opacity=".22" stroke-width="2"/>
+<text x="682" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">36</text>
+<path d="M682 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="794" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">44</text>
+<path d="M794 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="906" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">52</text>
+<path d="M906 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="1018" y="140" font-size="22" fill="#c1d2e5" text-anchor="middle" font-weight="700">60</text>
+<path d="M1018 153V513" stroke="#c1d2e5" stroke-opacity=".22" stroke-width="2"/>
+<text x="1074" y="140" font-size="22" fill="#ffc069" text-anchor="middle" font-weight="700">64</text>
+<path d="M1074 153V513" stroke="#ffc069" stroke-opacity=".22" stroke-width="2"/>
+<text x="36" y="187" font-size="24" fill="#ffc069" text-anchor="start" font-weight="700">start</text>
+<path d="M164 193H178V167H192V193H570V167H584V193H1116" stroke="#ffc069" stroke-width="3.3" fill="none"/>
+<text x="36" y="237" font-size="24" fill="#75e1cf" text-anchor="start" font-weight="700">busy</text>
+<path d="M164 243H178V217H1074V243H1116" stroke="#75e1cf" stroke-width="3.3" fill="none"/>
+<text x="36" y="287" font-size="24" fill="#75e1cf" text-anchor="start" font-weight="700">cs_n</text>
+<path d="M164 267H178V293H1074V267H1116" stroke="#75e1cf" stroke-width="3.3" fill="none"/>
+<text x="36" y="337" font-size="24" fill="#75e1cf" text-anchor="start" font-weight="700">sclk</text>
+<path d="M164 343H234V317H290V343H346V317H402V343H458V317H514V343H570V317H626V343H682V317H738V343H794V317H850V343H906V317H962V343H1018V317H1074V343H1116" stroke="#75e1cf" stroke-width="3.3" fill="none"/>
+<text x="36" y="387" font-size="24" fill="#75e1cf" text-anchor="start" font-weight="700">mosi</text>
+<path d="M164 393H178V367H290V393H402V367H514V393H738V367H850V393H962V367H1074V393H1116" stroke="#75e1cf" stroke-width="3.3" fill="none"/>
+<circle cx="234" cy="367" r="5" fill="#ffc069"/>
+<circle cx="346" cy="393" r="5" fill="#ffc069"/>
+<circle cx="458" cy="367" r="5" fill="#ffc069"/>
+<circle cx="570" cy="393" r="5" fill="#ffc069"/>
+<circle cx="682" cy="393" r="5" fill="#ffc069"/>
+<circle cx="794" cy="367" r="5" fill="#ffc069"/>
+<circle cx="906" cy="393" r="5" fill="#ffc069"/>
+<circle cx="1018" cy="367" r="5" fill="#ffc069"/>
+<text x="36" y="437" font-size="24" fill="#75e1cf" text-anchor="start" font-weight="700">miso</text>
+<path d="M164 443H402V417H850V443H1116" stroke="#75e1cf" stroke-width="3.3" fill="none"/>
+<circle cx="234" cy="443" r="5" fill="#ffc069"/>
+<circle cx="346" cy="443" r="5" fill="#ffc069"/>
+<circle cx="458" cy="417" r="5" fill="#ffc069"/>
+<circle cx="570" cy="417" r="5" fill="#ffc069"/>
+<circle cx="682" cy="417" r="5" fill="#ffc069"/>
+<circle cx="794" cy="417" r="5" fill="#ffc069"/>
+<circle cx="906" cy="443" r="5" fill="#ffc069"/>
+<circle cx="1018" cy="443" r="5" fill="#ffc069"/>
+<text x="36" y="487" font-size="24" fill="#ffc069" text-anchor="start" font-weight="700">done</text>
+<path d="M164 493H1074V467H1088V493H1116" stroke="#ffc069" stroke-width="3.3" fill="none"/>
+<text x="36" y="551" font-size="22" fill="#ffc069" text-anchor="start" font-weight="700">Rising-edge samples</text>
+<text x="310" y="551" font-size="22" fill="#f6f3e9" text-anchor="start" font-weight="400">MOSI   1010 0101   (0xA5)</text>
+<text x="694" y="551" font-size="22" fill="#f6f3e9" text-anchor="start" font-weight="400">MISO   0011 1100   (0x3C)</text>
+<text x="36" y="591" font-size="23" fill="#c1d2e5" text-anchor="start" font-weight="400">The request at cycle 28 is ignored. The original transfer completes at cycle 64.</text>
+</g></svg>

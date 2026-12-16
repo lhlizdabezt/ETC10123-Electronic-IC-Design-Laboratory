@@ -7,9 +7,31 @@ Begin with
 and the project README. Keep the RTL, testbench, constraints, report, and slides
 aligned to the same Mode 0, eight-bit contract.
 
-### Supplemental simulation
+### Supplemental simulations
 
-The [additional RTL check](../README.md#supplemental-rtl-simulation) runs in Icarus Verilog and in GitHub Actions. It was added after the course assessment. Keep its results separate from the original directed simulations and the campus timing reports.
+The [byte sweep](../README.md#supplemental-rtl-simulation) and control tests below run in Icarus Verilog and GitHub Actions. They extend the original course tests. Results from these simulations are separate from the campus timing reports.
+
+### Request and reset tests
+
+From the repository root, run the following commands with Icarus Verilog 12 and Python 3.9 or later. Python uses only the standard library.
+
+```bash
+cd projects/spi-master-asic
+mkdir -p build
+iverilog -g2012 -Wall -s spi_control_sweep -o build/spi_control_sweep RTL/spi_master.v Sim/RTL/spi_control_sweep.sv
+vvp build/spi_control_sweep
+python3 scripts/plot_control.py build/spi-control.csv build/spi-control.svg
+cmp build/spi-control.svg ../../assets/spi-control.svg
+```
+
+Look for two lines beginning with `PASS`. A successful comparison prints nothing. The CSV contains 68 samples for the case with a second request at cycle 28. Cycle -1 is the last idle sample. At cycle 64, `rx_data` changes from hexadecimal C3 to 3C. The next two cycles check that `done` clears and that no delayed request starts. The [timing note](spi-control.pdf) explains the clock calculation and the test conditions.
+
+| Input | Trials | What a failure means |
+| --- | ---: | --- |
+| One extra start pulse, cycles 1 through 64 | 64 | Check the busy gate, latched transmit data, chip select and completion edge. |
+| Reset 2 ns after the rising edge, cycles 0 through 63 | 64 | Check asynchronous output clearing and the first transfer after reset release. |
+
+The test changes the injection cycle, keeping the reset offset fixed. It does not test reset recovery or removal timing in silicon. To rebuild the [editable note](spi-control.typ), run `typst compile --root . docs/spi-control.typ docs/spi-control.pdf` from the repository root.
 
 ## 2. Configure licensed dependencies locally
 

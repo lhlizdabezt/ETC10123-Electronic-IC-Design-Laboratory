@@ -5,11 +5,15 @@ on:
     paths:
       - "projects/spi-master-asic/RTL/**"
       - "projects/spi-master-asic/Sim/RTL/**"
+      - "projects/spi-master-asic/scripts/plot_control.py"
+      - "assets/spi-control.svg"
       - ".github/workflows/rtl-verification.yml"
   pull_request:
     paths:
       - "projects/spi-master-asic/RTL/**"
       - "projects/spi-master-asic/Sim/RTL/**"
+      - "projects/spi-master-asic/scripts/plot_control.py"
+      - "assets/spi-control.svg"
       - ".github/workflows/rtl-verification.yml"
   workflow_dispatch:
 
@@ -39,3 +43,9 @@ jobs:
         run: |
           iverilog -g2012 -Wall -s spi_byte_sweep -o build/spi_byte_sweep RTL/spi_master.v Sim/RTL/spi_byte_sweep.sv
           vvp build/spi_byte_sweep
+      - name: Check busy requests, reset recovery and the sampled timing diagram
+        run: |
+          iverilog -g2012 -Wall -s spi_control_sweep -o build/spi_control_sweep RTL/spi_master.v Sim/RTL/spi_control_sweep.sv
+          vvp build/spi_control_sweep
+          python3 scripts/plot_control.py build/spi-control.csv build/spi-control.svg
+          cmp build/spi-control.svg ../../assets/spi-control.svg

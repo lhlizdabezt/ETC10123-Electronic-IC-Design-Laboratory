@@ -34,7 +34,7 @@ vvp build/spi_master_tb
 ```
 
 The testbench should report eight passed transactions, zero failed checks, and
-`TEST PASSED`. The [campus flow guide](docs/REPRODUCIBILITY.md) covers synthesis,
+`TEST PASSED`. The [reproduction guide](docs/REPRODUCIBILITY.md) covers synthesis,
 formal equivalence, physical implementation, and post-route simulation.
 
 ### Supplemental RTL simulation
@@ -49,6 +49,14 @@ vvp build/spi_byte_sweep
 At the default divider of four, the [SystemVerilog sweep](projects/spi-master-asic/Sim/RTL/spi_byte_sweep.sv) tests all **65,536 combinations** of one transmit byte and one receive byte. It checks serial clock timing, transmitted bit order, the received byte, chip select, busy status and the one-cycle completion pulse. Two more instances each test 256 complementary byte pairs at dividers one and three.
 
 This supplemental simulation uses ideal input timing and one transfer at a time. The original post-route results below cover the eight directed course transactions only.
+
+### Requests during a transfer and reset recovery
+
+The [control test](projects/spi-master-asic/Sim/RTL/spi_control_sweep.sv) injects a second one-cycle request at each of 64 clock positions, one per trial. The master ignored all 64 requests. A separate set of 64 trials interrupted a transfer with asynchronous reset. In every trial, the master returned to idle before the next rising system clock edge and completed a fresh transfer after reset.
+
+![Sampled Mode 0 signals. The SPI master ignores a second request at cycle 28 and completes the first transfer at cycle 64.](assets/spi-control.svg)
+
+[Read the one-page timing note](docs/spi-control.pdf) or [reproduce the trace](docs/REPRODUCIBILITY.md#request-and-reset-tests). Both tests use RTL simulation at a divider of four.
 
 ## Course results
 
@@ -99,13 +107,13 @@ flowchart LR
 - a clean source snapshot for campus execution
 - report source and figures cleared for sharing
 
-Download the assessed reports and presentation from the [coursework release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/tag/v1.0.0). The [latest release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/latest) provides the current source snapshot.
+Download the assessed reports and presentation from the [coursework release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/tag/v1.0.0). The [latest release](https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/releases/latest) includes the current source, timing note, CSV trace and simulation log.
 
 ## Frequently asked questions
 
 **What do the extra tests measure?** They check data and control signals in the RTL model. They cannot establish physical timing or electrical margins on a board.
 
-**Can I run the tests without campus libraries?** Both RTL simulations run with Icarus Verilog. [Synthesis and physical implementation](docs/REPRODUCIBILITY.md) require the licensed tools and libraries specified for the course.
+**Can I run the tests without campus libraries?** All three RTL testbenches run with Icarus Verilog. [Synthesis and physical implementation](docs/REPRODUCIBILITY.md) require the licensed tools and libraries specified for the course.
 
 ## Citation and contact
 
