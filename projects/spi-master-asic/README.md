@@ -71,4 +71,6 @@ multi-corner signoff. Do not describe the design as tapeout-ready.
 
 ## Supplemental simulation
 
-The [byte-pair test](Sim/RTL/spi_byte_sweep.sv) exercises full-duplex RTL transfers at three clock dividers. The [run instructions](../../README.md#supplemental-rtl-simulation) describe the coverage separately from the original course work.
+The [byte-pair test](Sim/RTL/spi_byte_sweep.sv) exercises full-duplex RTL transfers at three clock dividers. The [control test](Sim/RTL/spi_control_sweep.sv) checks overlapping requests and reset recovery at the default divider. See the [run instructions](../../README.md#supplemental-rtl-simulation) and [timing note](../../docs/spi-control.pdf).
+
+The [verification plan](docs/04_VERIFICATION_PLAN.md) lists the eight original transactions. Run `python3 scripts/quality_check.py` to check the table against the Verilog calls. The [manifest](MANIFEST.txt) lists all tracked paths in this project directory, including Git placeholders.

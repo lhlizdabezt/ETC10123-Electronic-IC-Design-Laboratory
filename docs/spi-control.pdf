@@ -83,7 +83,7 @@ endobj
 <</Type/StructElem/S/Document/P 2 0 R/K[4 0 R 5 0 R 6 0 R 9 0 R 10 0 R 11 0 R 13 0 R 14 0 R 18 0 R 19 0 R 22 0 R 23 0 R 26 0 R]>>
 endobj
 28 0 obj
-<</Type/Annot/Subtype/Link/Rect[443.7224 135.72339 535.07605 150.91003]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.4/docs/REPRODUCIBILITY.md)>>/F 4/StructParent 0/Contents(https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.4/docs/REPRODUCIBILITY.md)>>
+<</Type/Annot/Subtype/Link/Rect[443.7224 135.72339 535.07605 150.91003]/Border[0 0 0]/A<</Type/Action/S/URI/URI(https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/REPRODUCIBILITY.md)>>/F 4/StructParent 0/Contents(https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/REPRODUCIBILITY.md)>>
 endobj
 29 0 obj
 [/ICCBased 71 0 R]
@@ -573,7 +573,7 @@ endobj
 74 0 obj
 <</Length 1225/Type/Metadata/Subtype/XML>>
 stream
-<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">SPI Mode 0 | Requests during a transfer and reset recovery</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>ETC10123 laboratory portfolio</rdf:li></rdf:Seq></dc:creator><xmp:CreatorTool>Typst 0.15.1</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en-US</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-16T00:00:00+00:00</xmp:ModifyDate><xmp:CreateDate>2026-12-16T00:00:00+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>MrgfOtQ39C7PUVUYiokyiA==</xmpMM:InstanceID><xmpMM:DocumentID>MRn+KU6j4MfxY0C2Q1lf4g==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">SPI Mode 0 | Requests during a transfer and reset recovery</rdf:li></rdf:Alt></dc:title><dc:creator><rdf:Seq><rdf:li>ETC10123 laboratory portfolio</rdf:li></rdf:Seq></dc:creator><xmp:CreatorTool>Typst 0.15.1</xmp:CreatorTool><dc:language><rdf:Bag><rdf:li>en-US</rdf:li></rdf:Bag></dc:language><xmp:ModifyDate>2026-12-16T00:00:00+00:00</xmp:ModifyDate><xmp:CreateDate>2026-12-16T00:00:00+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>VGBYpeSN6fyzH5xJi1LrQA==</xmpMM:InstanceID><xmpMM:DocumentID>MRn+KU6j4MfxY0C2Q1lf4g==</xmpMM:DocumentID><xmpMM:RenditionClass>proof</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
 endstream
 endobj
 75 0 obj
@@ -658,7 +658,7 @@ xref
 0000085577 00000 n
 0000086879 00000 n
 trailer
-<</Size 76/Root 75 0 R/Info 73 0 R/ID[(MRn+KU6j4MfxY0C2Q1lf4g==)(MrgfOtQ39C7PUVUYiokyiA==)]>>
+<</Size 76/Root 75 0 R/Info 73 0 R/ID[(MRn+KU6j4MfxY0C2Q1lf4g==)(VGBYpeSN6fyzH5xJi1LrQA==)]>>
 startxref
 87050
 %%EOF

@@ -13,7 +13,9 @@ The self-checking testbench verifies:
 7. One-cycle `done` pulse.
 8. Correct full-duplex data for multiple patterns.
 
-## Test vectors
+## Directed test vectors
+
+The [course testbench](../Sim/RTL/spi_master_tb.v) sends these byte pairs in order. The master drives MOSI and samples MISO. Both columns use hexadecimal notation. The [recorded results](08_CURRENT_RESULTS.md) give the first pair as an example.
 
 | Test | Master TX | Slave TX | Purpose |
 |---:|---:|---:|---|
@@ -21,6 +23,14 @@ The self-checking testbench verifies:
 | 2 | `5A` | `C3` | Complementary mixed pattern |
 | 3 | `FF` | `00` | All-one transmit, all-zero receive |
 | 4 | `00` | `FF` | All-zero transmit, all-one receive |
+| 5 | `81` | `7E` | High first and last transmit bits |
+| 6 | `18` | `E7` | Two high bits in the middle of the transmit byte |
+| 7 | `AA` | `55` | Alternating bits starting high on MOSI |
+| 8 | `55` | `AA` | Alternating bits starting low on MOSI |
+
+## Supplemental RTL tests
+
+The [byte sweep](../Sim/RTL/spi_byte_sweep.sv) checks every transmit and receive byte pair at divider four. The [control sweep](../Sim/RTL/spi_control_sweep.sv) varies the cycle of a second start pulse or a reset. These tests run in RTL simulation only. The original gate-level results cover the eight directed transactions above.
 
 ## Formality checkpoints
 

@@ -11,6 +11,10 @@ warnings = []
 required = [
     'RTL/spi_master.v',
     'Sim/RTL/spi_master_tb.v',
+    'Sim/RTL/spi_byte_sweep.sv',
+    'Sim/RTL/spi_control_sweep.sv',
+    'scripts/plot_control.py',
+    'docs/04_VERIFICATION_PLAN.md',
     'cons/dc.sdc',
     'syn/scripts/synth.tcl',
     'Formal/Post_syn/scripts/formal_post_syn.tcl',
@@ -62,6 +66,17 @@ for rel in ['RTL/spi_master.v', 'Sim/RTL/spi_master_tb.v']:
         errors.append(f'Module balance failure in {rel}: {module_count} vs {endmodule_count}')
     if begin_count != end_count:
         errors.append(f'Begin/end balance failure in {rel}: {begin_count} vs {end_count}')
+
+# Keep the directed test plan synchronized with the assessed Verilog calls.
+bench = root / 'Sim/RTL/spi_master_tb.v'
+plan = root / 'docs/04_VERIFICATION_PLAN.md'
+if bench.is_file() and plan.is_file():
+    code = re.sub(r'//.*?$|/\*.*?\*/', '', bench.read_text(encoding='utf-8'), flags=re.M | re.S)
+    pairs = re.findall(r"run_transaction\s*\(\s*8'h([0-9A-F]{2})\s*,\s*8'h([0-9A-F]{2})\s*\)", code, re.I)
+    rows = re.findall(r'^\| (\d+) \| `([0-9A-F]{2})` \| `([0-9A-F]{2})` \|', plan.read_text(encoding='utf-8'), re.M)
+    expected = [(str(i), tx.upper(), rx.upper()) for i, (tx, rx) in enumerate(pairs, start=1)]
+    if len(expected) != 8 or expected != rows:
+        errors.append('Expected all eight directed byte pairs in testbench order in the verification plan.')
 
 shell_scripts = list(root.rglob('*.sh'))
 for script in shell_scripts:

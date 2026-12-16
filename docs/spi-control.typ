@@ -32,4 +32,4 @@ The test asserts active-low reset 2 ns after each of the 64 rising edges from cy
 
 #section[Scope and reproduction]
 Both tests use ideal digital inputs at one clock divider. They supplement the eight directed course transactions. Only the directed transactions have recorded post-route results. The
-#link("https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.4/docs/REPRODUCIBILITY.md")[#text(fill: teal)[#underline[reproduction guide]]] lists the commands that regenerate the CSV samples and Fig. 1.
+#link("https://github.com/lhlizdabezt/ETC10123-Electronic-IC-Design-Laboratory/blob/v1.0.5/docs/REPRODUCIBILITY.md")[#text(fill: teal)[#underline[reproduction guide]]] lists the commands that regenerate the CSV samples and Fig. 1.

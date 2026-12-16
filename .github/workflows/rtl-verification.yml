@@ -3,16 +3,12 @@ name: RTL verification
 on:
   push:
     paths:
-      - "projects/spi-master-asic/RTL/**"
-      - "projects/spi-master-asic/Sim/RTL/**"
-      - "projects/spi-master-asic/scripts/plot_control.py"
+      - "projects/spi-master-asic/**"
       - "assets/spi-control.svg"
       - ".github/workflows/rtl-verification.yml"
   pull_request:
     paths:
-      - "projects/spi-master-asic/RTL/**"
-      - "projects/spi-master-asic/Sim/RTL/**"
-      - "projects/spi-master-asic/scripts/plot_control.py"
+      - "projects/spi-master-asic/**"
       - "assets/spi-control.svg"
       - ".github/workflows/rtl-verification.yml"
   workflow_dispatch:
@@ -28,6 +24,10 @@ jobs:
         working-directory: projects/spi-master-asic
     steps:
       - uses: actions/checkout@v4
+      - name: Check the project manifest and directed byte pairs
+        run: |
+          git ls-files | diff -u MANIFEST.txt -
+          python3 scripts/quality_check.py
       - name: Install Icarus Verilog
         run: sudo apt-get update && sudo apt-get install --yes iverilog
       - name: Compile and run the self-checking testbench

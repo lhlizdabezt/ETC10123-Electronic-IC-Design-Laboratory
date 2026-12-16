@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 - Supplemental RTL tests and verification plan
+
+- Added a test for requests while busy and a reset sweep with a recovery transfer after each interruption.
+- Added the sampled trace, timing diagram and [timing note](../../docs/spi-control.pdf).
+- Listed all eight directed byte pairs in testbench order and added an automated comparison against the Verilog source.
+- Regenerated the file manifest for this project directory. The synthesizable RTL and recorded campus results are unchanged.
+
 ## 2026-07-24 - Placement recovery
 
 - Added a complete placement-only ICC2 script and guarded runner for resuming
